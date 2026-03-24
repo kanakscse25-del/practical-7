@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Favourite Teacher</title>
+
+<style>
+    body {
+        font-family: Arial;
+        text-align: center;
+        background-color: lightblue;
+    }
+
+    .box {
+        background: white;
+        margin: 50px;
+        padding: 20px;
+        border: 2px solid black;
+        border-radius: 10px;
+    }
+
+    h1 {
+        color: darkblue;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="box">
+    <h1>My Favourite Teacher</h1>
+    <p><b>Name:</b> Mrs. Sharma</p>
+    <p>She  is very kind and explains lessons clearly.</p>
+
+    <h3>Qualities</h3>
+    <ul>
+        <li>Helpful</li>
+        <li>Friendly</li>
+        <li>Motivating</li>
+    </ul>
+</div>
+
+</body>
+</html>
